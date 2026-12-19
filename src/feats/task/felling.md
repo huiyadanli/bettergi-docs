@@ -57,4 +57,8 @@ order: 20
 
 #### 挪德卡莱
 
-![](https://img.alicdn.com/imgextra/i4/2042484851/O1CN01hqigpo1lhoP5gWmLL_!!2042484851.jpg)
+![挪德卡莱伐木点](../../assets/wood/A5.3诺德卡莱伐木点.jpg)
+
+#### 至冬
+
+![至冬伐木点](../../assets/wood/A7.0至冬伐木点.jpg)
