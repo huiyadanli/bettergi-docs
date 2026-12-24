@@ -14,10 +14,6 @@ order: 20
 
 本文部分内容直接根据 [MAA网页端PR教程](https://maa.plus/docs/zh-cn/develop/pr-tutorial.html) 修改而成，感恩！
 
-**当你成功提交脚本时，就可以加入脚本开发者的大家庭啦。**  
-BetterGI脚本作者群（BetterGI内的脚本制作者可以进群,进群时需要在进群理由**附上github主页链接**，方便审核）：
-[764972801](https://qm.qq.com/q/wqgZhBJcPK) 
-
 
 ## 基本概念及名词解释
 
