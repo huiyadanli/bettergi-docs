@@ -122,7 +122,7 @@ order: 40
 #### 5.1 ⚔️ AutoFight
 此处存储的是BetterGI内置的、你订阅的或你编写的`战斗策略`（`.txt` 和 `.json` 两种格式），写法请查看[战斗策略脚本编写](/feats/task/domain.html#战斗策略脚本编写)和[JSON 战斗策略](/feats/task/domain.html#json-战斗策略)。 
 
-这些文件会在你选择战斗策略时出现在你的下拉列表里，两种格式同名时 `.json` 优先。
+在支持按类型选策略的版本中，同一目录下的同名 TXT 和 JSON 策略可以分别选择。按相对名称引用时，省略扩展名会优先使用 `.json`，也可以写全 `.txt` 指定文本策略。
 
 #### 5.2 🃏 AutoGeniusInvokation
 此处存储的是七圣召唤的`自定义打牌策略`（`.txt`），写法请查看[自定义打牌策略](/feats/task/tcg.html#自定义打牌策略)。
